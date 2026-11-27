@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ನಗೆ ಹಬ್ಬ – Premium Kannada Comedy (Demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Noto+Serif+Kannada:wght@500;700;800&family=Noto+Sans+Kannada:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffaf2;--surface:#fff;--ink:#2a1420;--muted:#6f5a63;--maroon:#5b0f2b;--gold:#c8a24a;--gold-ink:#3b2a05;--line:#e9dcc6;--green:#1d7a46;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0d14;--surface:#26141d;--ink:#f6ece0;--muted:#bba8a8;--maroon:#7a1a3d;--line:#43232f;--green:#4cc27f}}
+:root[data-theme="dark"]{--bg:#1a0d14;--surface:#26141d;--ink:#f6ece0;--muted:#bba8a8;--maroon:#7a1a3d;--line:#43232f;--green:#4cc27f}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Kannada",system-ui,sans-serif;line-height:1.65;font-size:16px;padding-bottom:84px}
+h1,h2,h3{font-family:"Playfair Display","Noto Serif Kannada",serif;line-height:1.2;margin:0;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.bar{background:var(--maroon);color:#f6e7c1;text-align:center;font-size:13px;padding:6px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font-family:"Playfair Display","Noto Serif Kannada",serif;font-weight:800;font-size:24px;text-decoration:none;color:var(--maroon)}
+:root[data-theme="dark"] .logo{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{color:var(--gold)}}
+.logo i{color:var(--gold);font-style:normal}
+nav{display:flex;gap:18px;font-size:14px;font-weight:500}
+nav a{text-decoration:none}
+@media (max-width:640px){nav{display:none}}
+.lang{display:flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--ink);padding:4px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--maroon);color:#fff}
+.hero{background:var(--maroon);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:1.1fr .9fr;align-items:center;padding-top:48px;padding-bottom:48px}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(36px,7vw,64px);font-weight:800}
+.hero p{color:#ecd9d9;max-width:44ch;margin:14px 0 24px;font-size:17px}
+.btn{display:inline-block;background:var(--gold);color:var(--gold-ink);font-weight:700;text-decoration:none;padding:12px 26px;border-radius:4px;border:0;font-size:15px;font-family:inherit;cursor:pointer;letter-spacing:.02em}
+.btn.ghost{background:none;color:#fff;border:1px solid var(--gold);margin-left:8px}
+.poster{aspect-ratio:4/5;max-width:340px;justify-self:center;width:100%;border:2px solid var(--gold);padding:10px;border-radius:4px}
+.poster div{height:100%;border:1px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;background:radial-gradient(circle at 50% 30%,#8a1f4a,#3d0a1d 70%)}
+.poster b{font-family:"Playfair Display","Noto Serif Kannada",serif;font-size:56px;color:var(--gold);line-height:1}
+.poster span{font-size:14px;letter-spacing:.12em;color:#f1dfb0}
+.trust{background:var(--surface);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;padding-top:14px;padding-bottom:14px;font-size:14px;font-weight:500}
+.trust span::before{content:"✓ ";color:var(--green);font-weight:800}
+section{padding:42px 0}
+h2{font-size:clamp(26px,5vw,36px);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chips button{border:1px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:5px 16px;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:150px;position:relative;display:flex;align-items:flex-end;padding:12px;color:#fff;font-family:"Playfair Display","Noto Serif Kannada",serif;font-size:22px;font-weight:700}
+.badge{position:absolute;top:10px;left:10px;background:var(--gold);color:var(--gold-ink);font:700 11px "Noto Sans Kannada",sans-serif;padding:2px 8px;border-radius:3px}
+.info{padding:14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.info small{color:var(--muted)}
+.rate{font-size:13px;color:var(--green);font-weight:700}
+.pr{font-weight:700;font-size:18px}
+.pr s{color:var(--muted);font-weight:400;font-size:14px;margin-left:6px}
+.pr em{font-style:normal;color:var(--green);font-size:13px;margin-left:6px}
+.add{margin-top:auto;padding-top:8px}
+.add .btn{width:100%;text-align:center}
+.qty{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--maroon);border-radius:4px;padding:3px}
+.qty button{width:38px;height:34px;border:0;background:var(--maroon);color:#fff;font-size:20px;border-radius:3px;cursor:pointer}
+.qty output{font-weight:700}
+.stars{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.star{text-align:center}
+.avatar{width:92px;height:92px;border-radius:50%;margin:0 auto 10px;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-size:34px;color:#fff}
+.star h3{font-size:18px}
+.star p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.rev{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.rev blockquote{margin:0;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);padding:16px}
+.rev cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+.corp{background:var(--maroon);color:#fff;padding:30px;border-radius:6px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border:1px solid var(--gold)}
+.corp p{margin:4px 0 0;color:#ecd9d9}
+footer{background:var(--maroon);color:#ecd9d9;font-size:14px;padding:30px 0}
+footer .wrap{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+footer h3{color:var(--gold);font-size:17px;margin-bottom:6px}
+footer p{margin:0}
+.demo{grid-column:1/-1;border-top:1px solid #8b3a58;padding-top:14px;font-size:13px}
+.cartbar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);z-index:6;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s}
+.cartbar.on{transform:none}
+.cartbar strong{font-family:"Playfair Display",serif;font-size:20px}
+.cartbar .btn{background:#25b866;color:#06251a}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cartbar{transition:none}}
+</style>
+</head>
+<body>
+<div class="bar" data-kn="ಕೋಡ್ NAGE10 ಬಳಸಿ ಗ್ರೂಪ್ ಬುಕಿಂಗ್‌ಗೆ 10% ರಿಯಾಯಿತಿ" data-en="Use code NAGE10 for 10% off group bookings">ಕೋಡ್ NAGE10 ಬಳಸಿ ಗ್ರೂಪ್ ಬುಕಿಂಗ್‌ಗೆ 10% ರಿಯಾಯಿತಿ</div>
+<header><div class="wrap">
+<a class="logo" href="#top">ನಗೆ <i>ಹಬ್ಬ</i></a>
+<nav><a href="#shows" data-kn="ಶೋಗಳು" data-en="Shows">ಶೋಗಳು</a><a href="#stars" data-kn="ಕಲಾವಿದರು" data-en="Comedians">ಕಲಾವಿದರು</a><a href="#faq" data-kn="ಪ್ರಶ್ನೆಗಳು" data-en="FAQ">ಪ್ರಶ್ನೆಗಳು</a><a href="#corp" data-kn="ಪ್ರೈವೇಟ್ ಶೋ" data-en="Private shows">ಪ್ರೈವೇಟ್ ಶೋ</a></nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="kn" aria-pressed="true">ಕನ್ನಡ</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1 data-kn="ಕನ್ನಡದ ಅತ್ಯುತ್ತಮ ಕಾಮಿಡಿ ಅನುಭವ" data-en="Kannada comedy, done in style">ಕನ್ನಡದ ಅತ್ಯುತ್ತಮ ಕಾಮಿಡಿ ಅನುಭವ</h1>
+<p data-kn="ಬೆಂಗಳೂರಿನ ಆಯ್ದ ಥಿಯೇಟರ್‌ಗಳಲ್ಲಿ ಲೈವ್ ಸ್ಟ್ಯಾಂಡ್‌ಅಪ್. ಕುಟುಂಬ ಸಮೇತ ಬನ್ನಿ, ಮನಸಾರೆ ನಕ್ಕು ಹೋಗಿ." data-en="Live stand-up at handpicked theatres in Bengaluru. Bring the family and laugh out loud.">ಬೆಂಗಳೂರಿನ ಆಯ್ದ ಥಿಯೇಟರ್‌ಗಳಲ್ಲಿ ಲೈವ್ ಸ್ಟ್ಯಾಂಡ್‌ಅಪ್. ಕುಟುಂಬ ಸಮೇತ ಬನ್ನಿ, ಮನಸಾರೆ ನಕ್ಕು ಹೋಗಿ.</p>
+<a class="btn" href="#shows" data-kn="ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡಿ" data-en="Book tickets">ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡಿ</a><a class="btn ghost" href="#corp" data-kn="ಪ್ರೈವೇಟ್ ಶೋ" data-en="Private shows">ಪ್ರೈವೇಟ್ ಶೋ</a>
+</div>
+<div class="poster" aria-hidden="true"><div><span>LIVE STAND-UP</span><b>ನಗೆ<br>ಹಬ್ಬ</b><span>BENGALURU 2026</span></div></div>
+</div></div>
+<div class="trust"><div class="wrap">
+<span data-kn="12,000+ ಟಿಕೆಟ್ ಮಾರಾಟ" data-en="12,000+ tickets sold">12,000+ ಟಿಕೆಟ್ ಮಾರಾಟ</span>
+<span data-kn="4.9 ರೇಟಿಂಗ್" data-en="4.9 average rating">4.9 ರೇಟಿಂಗ್</span>
+<span data-kn="ಸುಲಭ ರದ್ದತಿ" data-en="Easy rescheduling">ಸುಲಭ ರದ್ದತಿ</span>
+<span data-kn="WhatsApp ನಲ್ಲಿ ತಕ್ಷಣ ದೃಢೀಕರಣ" data-en="Instant WhatsApp confirmation">WhatsApp ನಲ್ಲಿ ತಕ್ಷಣ ದೃಢೀಕರಣ</span>
+</div></div>
+
+<section id="shows"><div class="wrap">
+<h2 data-kn="ಮುಂದಿನ ಶೋಗಳು" data-en="Upcoming shows">ಮುಂದಿನ ಶೋಗಳು</h2>
+<p class="sub" data-kn="ಮಾದರಿ ಡೇಟಾ. ದಿನಾಂಕ, ಬೆಲೆ ನಿಮ್ಮ ಶೋ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತದೆ." data-en="Sample data. Dates and prices change with your shows.">ಮಾದರಿ ಡೇಟಾ. ದಿನಾಂಕ, ಬೆಲೆ ನಿಮ್ಮ ಶೋ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತದೆ.</p>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="stars" style="background:var(--surface)"><div class="wrap">
+<h2 data-kn="ನಮ್ಮ ಕಲಾವಿದರು" data-en="Our comedians">ನಮ್ಮ ಕಲಾವಿದರು</h2>
+<p class="sub" data-kn="ಮಾದರಿ ಹೆಸರುಗಳು" data-en="Sample names">ಮಾದರಿ ಹೆಸರುಗಳು</p>
+<div class="stars">
+<div class="star"><div class="avatar" style="background:#5b0f2b">ಅ</div><h3 data-kn="ಅಭಿ" data-en="Abhi">ಅಭಿ</h3><p data-kn="ಟ್ರಾಫಿಕ್, ಆಫೀಸ್" data-en="Traffic, office life">ಟ್ರಾಫಿಕ್, ಆಫೀಸ್</p></div>
+<div class="star"><div class="avatar" style="background:#1f4e5f">ಸ</div><h3 data-kn="ಸಹನಾ" data-en="Sahana">ಸಹನಾ</h3><p data-kn="ಮದುವೆ, ಅತ್ತೆ-ಸೊಸೆ" data-en="Weddings, in-laws">ಮದುವೆ, ಅತ್ತೆ-ಸೊಸೆ</p></div>
+<div class="star"><div class="avatar" style="background:#6b4f12">ಕಿ</div><h3 data-kn="ಕಿರಣ್" data-en="Kiran">ಕಿರಣ್</h3><p data-kn="ಬೆಂಗಳೂರು ಜೀವನ" data-en="Bengaluru life">ಬೆಂಗಳೂರು ಜೀವನ</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2 data-kn="ಪ್ರೇಕ್ಷಕರ ಮಾತು" data-en="What the audience says">ಪ್ರೇಕ್ಷಕರ ಮಾತು</h2>
+<p class="sub" data-kn="ಮಾದರಿ ವಿಮರ್ಶೆಗಳು" data-en="Sample reviews">ಮಾದರಿ ವಿಮರ್ಶೆಗಳು</p>
+<div class="rev">
+<blockquote><span data-kn="ಟ್ರಾಫಿಕ್ ಜೋಕ್ ಕೇಳಿ ನಕ್ಕು ನಕ್ಕು ಮನೆ ತಲುಪೋದೇ ಮರೆತೆ." data-en="I laughed so hard at the traffic jokes, I forgot to go home.">ಟ್ರಾಫಿಕ್ ಜೋಕ್ ಕೇಳಿ ನಕ್ಕು ನಕ್ಕು ಮನೆ ತಲುಪೋದೇ ಮರೆತೆ.</span><cite>★★★★★ ಸ್ಯಾಂಪಲ್ ಪ್ರೇಕ್ಷಕ</cite></blockquote>
+<blockquote><span data-kn="ಅಪ್ಪ ಅಮ್ಮನ ಜೊತೆ ಹೋದೆ. ಅವರೇ ಮತ್ತೆ ಹೋಗೋಣ ಅಂದ್ರು." data-en="Took my parents. They were the ones asking to go again.">ಅಪ್ಪ ಅಮ್ಮನ ಜೊತೆ ಹೋದೆ. ಅವರೇ ಮತ್ತೆ ಹೋಗೋಣ ಅಂದ್ರು.</span><cite>★★★★★ ಸ್ಯಾಂಪಲ್ ಪ್ರೇಕ್ಷಕ</cite></blockquote>
+</div>
+</div></section>
+
+<section id="faq" style="background:var(--surface)"><div class="wrap">
+<h2 data-kn="ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು" data-en="Frequently asked">ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು</h2>
+<details><summary data-kn="ಶೋ ಎಷ್ಟು ಹೊತ್ತು?" data-en="How long is a show?">ಶೋ ಎಷ್ಟು ಹೊತ್ತು?</summary><p data-kn="ಸುಮಾರು 90 ನಿಮಿಷ, ಮಧ್ಯೆ 10 ನಿಮಿಷ ಇಂಟರ್‌ವಲ್." data-en="About 90 minutes with a 10-minute interval.">ಸುಮಾರು 90 ನಿಮಿಷ, ಮಧ್ಯೆ 10 ನಿಮಿಷ ಇಂಟರ್‌ವಲ್.</p></details>
+<details><summary data-kn="ಮಕ್ಕಳನ್ನು ಕರೆತರಬಹುದಾ?" data-en="Can I bring children?">ಮಕ್ಕಳನ್ನು ಕರೆತರಬಹುದಾ?</summary><p data-kn="12 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರಿಗೆ ಸೂಕ್ತ. ಶೋ ಕುಟುಂಬ ಸ್ನೇಹಿ." data-en="Suitable for ages 12 and up. The show is family friendly.">12 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರಿಗೆ ಸೂಕ್ತ. ಶೋ ಕುಟುಂಬ ಸ್ನೇಹಿ.</p></details>
+<details><summary data-kn="ದಿನಾಂಕ ಬದಲಿಸಬಹುದಾ?" data-en="Can I change my date?">ದಿನಾಂಕ ಬದಲಿಸಬಹುದಾ?</summary><p data-kn="ಶೋಗೆ 48 ಗಂಟೆ ಮೊದಲು WhatsApp ಮಾಡಿ, ಬೇರೆ ದಿನಕ್ಕೆ ಬದಲಿಸುತ್ತೇವೆ." data-en="Message us on WhatsApp 48 hours before, and we’ll move you to another show.">ಶೋಗೆ 48 ಗಂಟೆ ಮೊದಲು WhatsApp ಮಾಡಿ, ಬೇರೆ ದಿನಕ್ಕೆ ಬದಲಿಸುತ್ತೇವೆ.</p></details>
+</div></section>
+
+<section id="corp"><div class="wrap"><div class="corp">
+<div><h2 data-kn="ನಿಮ್ಮ ಈವೆಂಟ್‌ಗೆ ಪ್ರೈವೇಟ್ ಕಾಮಿಡಿ ಶೋ" data-en="A private comedy show for your event">ನಿಮ್ಮ ಈವೆಂಟ್‌ಗೆ ಪ್ರೈವೇಟ್ ಕಾಮಿಡಿ ಶೋ</h2><p data-kn="ಕಾರ್ಪೊರೇಟ್, ಮದುವೆ, ಕಾಲೇಜ್ ಫೆಸ್ಟ್. 50 ರಿಂದ 1,000 ಜನ." data-en="Corporate events, weddings and college fests. 50 to 1,000 guests.">ಕಾರ್ಪೊರೇಟ್, ಮದುವೆ, ಕಾಲೇಜ್ ಫೆಸ್ಟ್. 50 ರಿಂದ 1,000 ಜನ.</p></div>
+<a class="btn" href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20a%20private%20comedy%20show" target="_blank" rel="noopener" data-kn="ಕೋಟ್ ಕೇಳಿ" data-en="Get a quote">ಕೋಟ್ ಕೇಳಿ</a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div><h3>ನಗೆ ಹಬ್ಬ</h3><p data-kn="ಕನ್ನಡದ ಲೈವ್ ಸ್ಟ್ಯಾಂಡ್‌ಅಪ್ ಕಾಮಿಡಿ" data-en="Live Kannada stand-up comedy">ಕನ್ನಡದ ಲೈವ್ ಸ್ಟ್ಯಾಂಡ್‌ಅಪ್ ಕಾಮಿಡಿ</p></div>
+<div><h3 data-kn="ಸಂಪರ್ಕ" data-en="Contact">ಸಂಪರ್ಕ</h3><p><a href="tel:+919999999999">+91 99999 99999</a></p></div>
+<div><h3 data-kn="ಕಚೇರಿ" data-en="Office">ಕಚೇರಿ</h3><p data-kn="ಬೆಂಗಳೂರು (ಮಾದರಿ ವಿಳಾಸ)" data-en="Bengaluru (sample address)">ಬೆಂಗಳೂರು (ಮಾದರಿ ವಿಳಾಸ)</p></div>
+<div class="demo"><b data-kn="ಇದು ಡೆಮೊ ವೆಬ್‌ಸೈಟ್." data-en="This is a demo website.">ಇದು ಡೆಮೊ ವೆಬ್‌ಸೈಟ್.</b> <span data-kn="ನಿಮ್ಮ ಬಿಸಿನೆಸ್‌ಗೂ ಇಂತಹ ವೆಬ್‌ಸೈಟ್ ಬೇಕಾ? DM ಮಾಡಿ." data-en="Want one like this for your business? Send a DM.">ನಿಮ್ಮ ಬಿಸಿನೆಸ್‌ಗೂ ಇಂತಹ ವೆಬ್‌ಸೈಟ್ ಬೇಕಾ? DM ಮಾಡಿ.</span></div>
+</div></footer>
+
+<div class="cartbar" id="cartbar"><div><span id="cnt"></span><br><strong id="total"></strong></div><a class="btn" id="order" href="#" target="_blank" rel="noopener" data-kn="WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ" data-en="Book on WhatsApp">WhatsApp ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿ</a></div>
+
+<script>
+var shows=[
+{c:"kn",g:"linear-gradient(135deg,#5b0f2b,#b0446b)",b:"ಸೆಲ್ಲಿಂಗ್ ಫಾಸ್ಟ್",be:"Selling fast",kn:"ಟ್ರಾಫಿಕ್ ಪುರಾಣ",en:"Traffic Puraana",vk:"ಜಯನಗರ · ಡಿ.5 · 7:30 PM",ve:"Jayanagar · Dec 5 · 7:30 PM",p:399,o:499,r:"4.9"},
+{c:"fam",g:"linear-gradient(135deg,#1f4e5f,#3f8f9e)",b:"ಫ್ಯಾಮಿಲಿ",be:"Family",kn:"ಮದುವೆ ಮತ್ತು ಮಂಡೆಬಿಸಿ",en:"Weddings & Headaches",vk:"ಇಂದಿರಾನಗರ · ಡಿ.12 · 7:30 PM",ve:"Indiranagar · Dec 12 · 7:30 PM",p:499,o:599,r:"4.8"},
+{c:"kn",g:"linear-gradient(135deg,#6b4f12,#c8a24a)",b:"ಹೊಸದು",be:"New",kn:"ಆಫೀಸ್ ಅವತಾರ",en:"Office Avatar",vk:"ಬನಶಂಕರಿ · ಡಿ.19 · 7:00 PM",ve:"Banashankari · Dec 19 · 7:00 PM",p:349,o:449,r:"4.7"},
+{c:"fam",g:"linear-gradient(135deg,#3b2a5e,#7a5fb5)",b:"ಫ್ಯಾಮಿಲಿ",be:"Family",kn:"ಅತ್ತೆ ಸ್ಪೆಷಲ್",en:"In-laws Special",vk:"ಮಲ್ಲೇಶ್ವರ · ಡಿ.26 · 7:30 PM",ve:"Malleshwaram · Dec 26 · 7:30 PM",p:449,o:549,r:"4.9"}
+];
+var cats=[["all","ಎಲ್ಲಾ","All"],["kn","ಕನ್ನಡ ಸ್ಪೆಷಲ್","Kannada specials"],["fam","ಫ್ಯಾಮಿಲಿ","Family"]];
+var qty=shows.map(function(){return 0}),lang="kn",cat="all";
+var grid=document.getElementById("grid"),chips=document.getElementById("chips");
+function render(){
+chips.innerHTML="";
+cats.forEach(function(c){var b=document.createElement("button");b.type="button";b.dataset.c=c[0];b.textContent=lang==="kn"?c[1]:c[2];b.setAttribute("aria-pressed",c[0]===cat);chips.appendChild(b)});
+grid.innerHTML="";
+shows.forEach(function(s,i){
+if(cat!=="all"&&s.c!==cat)return;
+var d=document.createElement("div");d.className="card";
+var off=Math.round((s.o-s.p)/s.o*100);
+var act=qty[i]?'<div class="qty"><button type="button" aria-label="−" data-i="'+i+'" data-d="-1">−</button><output>'+qty[i]+'</output><button type="button" aria-label="+" data-i="'+i+'" data-d="1">+</button></div>':'<button type="button" class="btn" data-i="'+i+'" data-d="1">'+(lang==="kn"?"ಟಿಕೆಟ್ ಸೇರಿಸಿ":"Add ticket")+'</button>';
+d.innerHTML='<div class="art" style="background:'+s.g+'"><span class="badge">'+(lang==="kn"?s.b:s.be)+'</span>'+s[lang]+'</div><div class="info"><small>'+(lang==="kn"?s.vk:s.ve)+'</small><span class="rate">★ '+s.r+'</span><div class="pr">₹'+s.p+'<s>₹'+s.o+'</s><em>'+off+'% off</em></div><div class="add">'+act+'</div></div>';
+grid.appendChild(d);
+});
+update();
+}
+function update(){
+var t=0,n=0,lines=[];
+shows.forEach(function(s,i){if(qty[i]){t+=qty[i]*s.p;n+=qty[i];lines.push(qty[i]+" ticket(s) - "+s.en+" ("+s.ve+"), Rs "+s.p+" each")}});
+var bar=document.getElementById("cartbar");
+bar.classList.toggle("on",n>0);
+document.getElementById("cnt").textContent=n+(lang==="kn"?" ಟಿಕೆಟ್":" ticket(s)");
+document.getElementById("total").textContent="₹"+t;
+document.getElementById("order").href="https://wa.me/919999999999?text="+encodeURIComponent("Hi, I want to book:\n"+lines.join("\n")+"\nTotal: Rs "+t);
+}
+grid.addEventListener("click",function(e){
+var b=e.target.closest("button[data-i]");if(!b)return;
+var i=+b.dataset.i;qty[i]=Math.max(0,qty[i]+(+b.dataset.d));render();
+});
+chips.addEventListener("click",function(e){var b=e.target.closest("button");if(b){cat=b.dataset.c;render()}});
+function setLang(l){
+lang=l;document.documentElement.lang=l;
+document.querySelectorAll("[data-kn]").forEach(function(el){el.textContent=el.dataset[l]});
+document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+render();
+}
+document.querySelector(".lang").addEventListener("click",function(e){var b=e.target.closest("button");if(b)setLang(b.dataset.l)});
+render();
+</script>
+</body>
+</html>
